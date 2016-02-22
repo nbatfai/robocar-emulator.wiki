@@ -136,7 +136,7 @@ If everything is OK, you will see all agents in the display window as it is show
 The submission process is divided into the following two steps.
 
 ### Submission of Team Qualification Paper ###
-Each team must fill out the [Team Qualification Paper](https://code.google.com/p/robocar-emulator/source/browse/#git%2Fdoc%2Fqualification) and return it to [Robocar World Championship - Robocar City Emulator](https://groups.google.com/forum/?hl=hu#!forum/rcemu) mailing list. The file `rcarwcup-qualification.xml` is a _**DocBook 5.1 XML**_ document that can be edited by any text editor. Please submit it in PDF form. Creating PDF is as simple as typing `make` in the `qualification` directory:
+Each team must fill out the [Team Qualification Paper](https://github.com/nbatfai/robocar-emulator/tree/master/doc/qualification) and return it to [Robocar World Championship - Robocar City Emulator](https://groups.google.com/forum/?hl=hu#!forum/rcemu) mailing list. The file `rcarwcup-qualification.xml` is a _**DocBook 5.1 XML**_ document that can be edited by any text editor. Please submit it in PDF form. Creating PDF is as simple as typing `make` in the `qualification` directory:
 
 ```
 [nbatfai@desteny qualification]$ make
